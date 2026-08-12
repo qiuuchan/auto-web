@@ -1,0 +1,4 @@
+# External browser user-data-dirs and the spawn registry live here.
+# These contain live login/session state — DO NOT commit or share.
+*
+!.gitignore

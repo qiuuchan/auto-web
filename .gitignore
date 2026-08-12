@@ -1,0 +1,20 @@
+# Secrets — never commit
+.env
+
+# Persistent browser profiles (live login sessions)
+chrome-debug-profile/
+edge-debug-profile/
+
+# Generated Midscene output (logs contain account credentials)
+midscene_run/
+midscene_test/
+
+# Account login JSONs
+tmp_*.json
+
+# Misc
+serve_cors.log
+__pycache__/
+*.pyc
+node_modules/
+dist/
